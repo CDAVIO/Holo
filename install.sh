@@ -1,7 +1,7 @@
 #!/bin/bash
 # Installs Holo for Mac: downloads the latest release, copies it to Applications and opens it.
 #
-#   curl -fsSL https://cdavio.github.io/Holo/install.sh | bash
+#   curl -fsSL https://holo-cdav.netlify.app/install.sh | bash
 #
 # HOLO_DIR=<folder> installs somewhere else. HOLO_OPEN=0 skips opening the app.
 set -euo pipefail

@@ -11,9 +11,9 @@
 <p align="center">
   <a href="https://github.com/CDAVIO/Holo/releases/latest/download/Holo.dmg"><b>Download for Mac</b></a>
   &nbsp;·&nbsp;
-  <a href="https://cdavio.github.io/Holo/">Website</a>
+  <a href="https://holo-cdav.netlify.app/">Website</a>
   &nbsp;·&nbsp;
-  <a href="https://cdavio.github.io/Holo/legal.html">Privacy and License</a>
+  <a href="https://holo-cdav.netlify.app/legal.html">Privacy and License</a>
 </p>
 
 <p align="center">
@@ -33,6 +33,7 @@ It is free, it works on your own network, and there is nothing to install on the
 - **Drag into any app.** Pull a card to the edge of the screen and it becomes a real file. Drop it on the Desktop, in Finder, Mail or a chat.
 - **Shake to send.** Turn it on in the phone page's Settings and choose left and right, up and down, or both. It is off until you ask for it.
 - **Your colour.** Lime by default. Pick one of seven colours or mix your own, and the grid, the glow and the phone page change together.
+- **Updates itself.** Choose Check for Updates and Holo downloads the new version, replaces itself and opens again.
 - **Nothing to install on the phone.** Scan a code with the Camera and Holo opens in Safari. Add it to your Home Screen to keep it one tap away.
 
 ## Install
@@ -46,7 +47,7 @@ Holo is not yet notarized by Apple, so macOS asks you to confirm the first launc
 If you prefer the Terminal, this downloads Holo, installs it in Applications and opens it:
 
 ```bash
-curl -fsSL https://cdavio.github.io/Holo/install.sh | bash
+curl -fsSL https://holo-cdav.netlify.app/install.sh | bash
 ```
 
 ## Use
@@ -81,7 +82,7 @@ Tap the settings button at the top right of the phone page and choose a directio
 - **Only your devices.** A device that has not scanned the code cannot send anything to your Mac or read what you send.
 - **A new code whenever you want.** Creating a new code disconnects every device that used the old one.
 
-The page on the phone is loaded from your Mac over your local network without HTTPS. Your files are encrypted before they are sent, but you should still pair only on networks you trust and treat the code like a password. The full notes are on the [Security page](https://cdavio.github.io/Holo/legal.html#security).
+The page on the phone is loaded from your Mac over your local network without HTTPS. Your files are encrypted before they are sent, but you should still pair only on networks you trust and treat the code like a password. The full notes are on the [Security page](https://holo-cdav.netlify.app/legal.html#security).
 
 ## Requirements
 
@@ -91,7 +92,9 @@ The page on the phone is loaded from your Mac over your local network without HT
 
 ## Questions and feedback
 
-Open an issue in [Issues](https://github.com/CDAVIO/Holo/issues). Include your macOS version, your iPhone or iPad model, and what you expected to happen.
+Found a bug? Choose Report a Bug from the Holo icon in the menu bar, or [open an issue](https://github.com/CDAVIO/Holo/issues/new?template=bug_report.md). The form asks for what happened, what you expected, and your versions of Holo, macOS and iOS.
+
+CDAV.IO on [LinkedIn](https://www.linkedin.com/in/cristea-david/), [GitHub](https://github.com/CDAVIO) and [Instagram](https://www.instagram.com/cdav.io/).
 
 ## License
 

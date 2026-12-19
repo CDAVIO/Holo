@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Questions about how Holo works
+    url: https://holo-cdav.netlify.app/#questions
+    about: The most common questions are answered on the website.

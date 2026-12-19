@@ -435,6 +435,20 @@ code { font-family: var(--mono); font-size: 13px; color: var(--accent); }
 .foot-side { display: flex; gap: 24px; font-size: 14.5px; color: var(--soft); }
 .foot-right { justify-content: flex-end; }
 .foot-side a:hover { color: var(--ink); }
+.social { display: flex; justify-content: center; gap: 12px; margin-top: 26px; }
+.social a {
+  width: 42px;
+  height: 42px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  border: 1px solid var(--line);
+  background: var(--glass);
+  color: var(--soft);
+  transition: color 0.2s ease, border-color 0.2s ease, transform 0.2s ease;
+}
+.social a:hover { color: var(--accent); border-color: rgba(var(--accent-rgb), 0.5); transform: translateY(-2px); }
+.social svg { width: 18px; height: 18px; fill: currentColor; }
 .copy { margin-top: 20px; text-align: center; font-size: 13px; color: var(--dim); }
 
 /* Legal page */
