@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Holo">
+  <rect width="64" height="64" rx="14" fill="#070A06"/>
+  <ellipse cx="32" cy="46.5" rx="17" ry="6" fill="none" stroke="#C7FF3D" stroke-width="3.4"/>
+  <rect x="21.5" y="10" width="21" height="24.5" rx="5" fill="#FFFFFF" transform="rotate(-12 32 22)"/>
+</svg>

@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Holo: Privacy, License and Security</title>
+<meta name="description" content="Privacy policy, license agreement and security notes for Holo by CDAV.IO.">
+<meta name="theme-color" content="#050705">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="assets/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<div class="backdrop" aria-hidden="true"></div>
+
+<header class="bar">
+  <nav class="bar-side" aria-label="Sections">
+    <a href="#privacy">Privacy</a>
+    <a href="#license">License</a>
+  </nav>
+  <a class="brand" href="index.html" aria-label="Holo home">
+    <img src="assets/logo.svg" width="30" height="30" alt="">
+    <span>Holo</span>
+  </a>
+  <nav class="bar-side bar-right" aria-label="More">
+    <a href="#security">Security</a>
+    <a class="pill" href="index.html#download">Download</a>
+  </nav>
+</header>
+
+<main class="doc">
+  <p class="eyebrow">Legal</p>
+  <h1>Privacy, License and Security</h1>
+  <p class="fine">Last updated 19 December 2026. Holo is made by CDAV.IO.</p>
+
+  <h2 id="privacy">Privacy</h2>
+  <p>Holo does not collect anything about you. There is no account, no analytics, no advertising and no server run by CDAV.IO that your files pass through.</p>
+  <h3>What stays on your devices</h3>
+  <ul>
+    <li>Files, links and notes you send travel directly from your iPhone or iPad to your Mac over your local network. They are saved in the folder you choose on your Mac.</li>
+    <li>The pairing key is stored on your Mac, and in Safari on the device that scanned the code. It never leaves those two devices.</li>
+    <li>Your settings are stored on your Mac.</li>
+  </ul>
+  <h3>Network access</h3>
+  <p>Holo listens for connections on your local network so that your phone can reach your Mac. macOS may ask you to allow this the first time. Holo does not contact any internet service.</p>
+  <h3>This website</h3>
+  <p>This website is hosted by GitHub Pages and the download is hosted by GitHub. GitHub may record technical details such as your IP address when you visit or download. This website itself sets no cookies and runs no tracking scripts.</p>
+
+  <h2 id="license">License</h2>
+  <p>Holo is free. By downloading or using it you agree to the terms below.</p>
+  <h3>What you may do</h3>
+  <ul>
+    <li>Install and use Holo on any Mac you own or control, for personal or commercial work, at no cost.</li>
+    <li>Share the link to this website so that others can download Holo for themselves.</li>
+  </ul>
+  <h3>What you may not do</h3>
+  <ul>
+    <li>Sell, rent or sublicense Holo, or offer it for download from another location without written permission.</li>
+    <li>Modify, decompile or reverse engineer Holo, except where the law gives you that right.</li>
+    <li>Remove or change the Holo or CDAV.IO names, marks or notices.</li>
+  </ul>
+  <h3>Ownership</h3>
+  <p>Holo, its name, logo and design are the property of CDAV.IO. This license gives you the right to use the app. It does not transfer ownership.</p>
+  <h3>No warranty</h3>
+  <p>Holo is provided as it is, without warranty of any kind. To the extent the law allows, CDAV.IO is not liable for any loss or damage that results from using it, including lost or damaged files. Keep copies of anything important.</p>
+  <h3>Changes</h3>
+  <p>These terms may change with a new version of Holo. The version published on this page applies to the current release.</p>
+
+  <h2 id="security">Security</h2>
+  <p>Holo is designed for the network you already trust: your home, your studio, your phone's hotspot.</p>
+  <ul>
+    <li>The code you scan contains a random 256-bit key. It is created on your Mac and shared only through the code on your screen.</li>
+    <li>Everything the phone sends is encrypted with ChaCha20 and authenticated with HMAC-SHA256 using keys derived from that key. Requests without a valid signature are rejected, and a captured request cannot be replayed.</li>
+    <li>Creating a new code replaces the key. Devices that used the old code can no longer connect.</li>
+    <li>Holo for Mac only accepts connections from the local network and does not open any port on your router.</li>
+  </ul>
+  <h3>What to keep in mind</h3>
+  <p>The page that runs on your phone is loaded from your Mac over your local network without HTTPS, because a Mac on a home network has no public certificate. Your files are still encrypted before they are sent, but for that reason you should only pair on networks you trust, and you should treat the code like a password: anyone who can photograph it can send files to your Mac until you create a new one.</p>
+  <h3>Reporting a problem</h3>
+  <p>If you find a security problem, please open a report at <a href="https://github.com/CDAVIO/Holo/issues">github.com/CDAVIO/Holo/issues</a>.</p>
+</main>
+
+<footer class="foot">
+  <nav class="foot-menu" aria-label="Footer">
+    <div class="foot-side">
+      <a href="#privacy">Privacy</a>
+      <a href="#license">License</a>
+      <a href="#security">Security</a>
+    </div>
+    <a class="brand" href="index.html"><img src="assets/logo.svg" width="26" height="26" alt=""><span>Holo</span></a>
+    <div class="foot-side foot-right">
+      <a href="https://github.com/CDAVIO/Holo/issues">Support</a>
+      <a href="https://github.com/CDAVIO/Holo/releases">Releases</a>
+      <a href="https://github.com/CDAVIO/Holo">GitHub</a>
+    </div>
+  </nav>
+  <p class="copy">Copyright © 2026 CDAV.IO. Mac, MacBook, iMac, iPhone, iPad and Safari are trademarks of Apple Inc.</p>
+</footer>
+</body>
+</html>

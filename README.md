@@ -1,0 +1,94 @@
+<p align="center">
+  <img src="assets/icon-512.png" width="112" height="112" alt="Holo icon">
+</p>
+
+<h1 align="center">Holo</h1>
+
+<p align="center">
+  Swipe on your iPhone. It lands on your Mac.
+</p>
+
+<p align="center">
+  <a href="https://github.com/CDAVIO/Holo/releases/latest/download/Holo.dmg"><b>Download for Mac</b></a>
+  &nbsp;·&nbsp;
+  <a href="https://cdavio.github.io/Holo/">Website</a>
+  &nbsp;·&nbsp;
+  <a href="https://cdavio.github.io/Holo/legal.html">Privacy and License</a>
+</p>
+
+<p align="center">
+  <img src="assets/hero.png" width="860" alt="Cards swiped on an iPhone landing on a grid of light on a Mac">
+</p>
+
+Holo sends photos, videos, files and links from your iPhone or iPad to your Mac with one swipe. They arrive on a grid of light across your screen, ready to arrange, stack, save as a folder or drag into any app.
+
+It is free, it works on your own network, and there is nothing to install on the phone.
+
+## What it does
+
+- **Photos and videos.** Pick one or fifty from your library. Each one flies across and settles on the grid in full quality.
+- **Files of any kind.** PDFs, documents, archives, audio. If the Files app can open it, Holo can send it.
+- **Links and notes.** Paste an address or type a line of text. Double-click the card on your Mac to open the page.
+- **Arrange with your hands.** Throw cards around, pinch on the trackpad to stack them, spread them back out, or save the lot as a folder on your Desktop.
+- **Drag into any app.** Pull a card to the edge of the screen and it becomes a real file. Drop it on the Desktop, in Finder, Mail or a chat.
+- **Nothing to install on the phone.** Scan a code with the Camera and Holo opens in Safari. Add it to your Home Screen to keep it one tap away.
+
+## Install
+
+1. Download [Holo.dmg](https://github.com/CDAVIO/Holo/releases/latest/download/Holo.dmg).
+2. Open it and drag Holo to Applications.
+3. Open Holo. Its icon appears in the menu bar.
+
+Holo is not yet notarized by Apple, so macOS asks you to confirm the first launch. Open the app once, then go to System Settings, Privacy & Security, and choose Open Anyway. You only do this once.
+
+If you prefer the Terminal, this downloads Holo, installs it in Applications and opens it:
+
+```bash
+curl -fsSL https://cdavio.github.io/Holo/install.sh | bash
+```
+
+## Use
+
+1. Click the Holo icon in the menu bar and choose Connect iPhone or iPad.
+2. Point your iPhone or iPad camera at the code. Both devices need to be on the same Wi-Fi network, or connected through Personal Hotspot.
+3. Choose photos, videos, files or a link on the phone and swipe up.
+
+Everything you send is saved in the Holo folder inside Downloads the moment it arrives. You can choose another folder in Settings.
+
+Press Control, Option and H to show or hide the deck at any time.
+
+| On the deck | What happens |
+| --- | --- |
+| Drag a card | Moves it. Let go while moving and it glides. |
+| Drag to the edge of the screen | Takes the file out, to drop on the Desktop or in any app. |
+| Pinch in or out on the trackpad | Stacks the cards or spreads them out. |
+| Double-click, or Return | Opens the file or the link. |
+| Right-click | Open, Show in Finder, Copy, Remove from Deck. |
+| Command-A, Command-C | Selects every card, copies the selected files. |
+| Delete | Removes the selected cards from the deck. The files stay in the folder. |
+| Escape | Closes the deck. |
+
+## Security
+
+- **Local only.** There is no account, no server and no cloud. Files go from one device to the other over your own network.
+- **Encrypted with the code you scan.** The code carries a random 256-bit key. Everything the phone sends is encrypted with ChaCha20 and signed with HMAC-SHA256.
+- **Only your devices.** A device that has not scanned the code cannot send anything to your Mac or read what you send.
+- **A new code whenever you want.** Creating a new code disconnects every device that used the old one.
+
+The page on the phone is loaded from your Mac over your local network without HTTPS. Your files are encrypted before they are sent, but you should still pair only on networks you trust and treat the code like a password. The full notes are on the [Security page](https://cdavio.github.io/Holo/legal.html#security).
+
+## Requirements
+
+- A Mac with macOS 13 Ventura or later, Apple silicon or Intel.
+- An iPhone, iPad or iPhone Duo with a current version of Safari.
+- Both on the same network.
+
+## Questions and feedback
+
+Open an issue in [Issues](https://github.com/CDAVIO/Holo/issues). Include your macOS version, your iPhone or iPad model, and what you expected to happen.
+
+## License
+
+Holo is free to download and use, for personal and commercial work. It may not be resold, redistributed or modified. The full terms are in [LICENSE.md](LICENSE.md).
+
+Copyright © 2026 CDAV.IO. Mac, MacBook, iMac, iPhone, iPad and Safari are trademarks of Apple Inc.

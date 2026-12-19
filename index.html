@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Holo: swipe on your iPhone, it lands on your Mac</title>
+<meta name="description" content="Holo sends photos, videos, files and links from your iPhone or iPad to your Mac with one swipe. Free for Mac. Nothing to install on the phone.">
+<meta name="theme-color" content="#050705">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Holo: swipe on your iPhone, it lands on your Mac">
+<meta property="og:description" content="Photos, videos, files and links fly from your iPhone or iPad onto a light grid on your Mac. Free for Mac. Nothing to install on the phone.">
+<meta property="og:image" content="https://cdavio.github.io/Holo/assets/og.png">
+<meta property="og:url" content="https://cdavio.github.io/Holo/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="assets/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<div class="backdrop" aria-hidden="true"></div>
+
+<header class="bar">
+  <nav class="bar-side" aria-label="Sections">
+    <a href="#features">Features</a>
+    <a href="#how">How it works</a>
+  </nav>
+  <a class="brand" href="#top" aria-label="Holo, back to top">
+    <img src="assets/logo.svg" width="30" height="30" alt="">
+    <span>Holo</span>
+  </a>
+  <nav class="bar-side bar-right" aria-label="More">
+    <a href="#security">Security</a>
+    <a class="pill" href="#download">Download</a>
+  </nav>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <p class="eyebrow">For Mac, iPhone and iPad</p>
+    <h1>Swipe on your iPhone.<br><span>It lands on your Mac.</span></h1>
+    <p class="lead">Holo sends photos, videos, files and links to your Mac with one swipe. They arrive on a grid of light across your screen, ready to drag into any app.</p>
+    <div class="cta">
+      <a class="btn btn-main" href="https://github.com/CDAVIO/Holo/releases/latest/download/Holo.dmg">Download for Mac</a>
+      <a class="btn" href="#how">See how it works</a>
+    </div>
+    <p class="fine">Free. macOS 13 or later, Apple silicon and Intel. Nothing to install on the phone.</p>
+
+    <div class="stage" id="stage">
+      <div class="mac">
+        <div class="mac-notch"></div>
+        <canvas id="deck" width="1200" height="720" role="img" aria-label="Animation: cards swiped on a phone fly onto a grid on a Mac screen"></canvas>
+        <div class="mac-hud"><img src="assets/logo.svg" width="18" height="18" alt=""><b>Holo</b><i>iPhone connected</i></div>
+      </div>
+      <div class="phone" aria-hidden="true">
+        <div class="phone-island"></div>
+        <div class="phone-top"><img src="assets/logo.svg" width="14" height="14" alt=""><b>Holo</b></div>
+        <div class="phone-hint">
+          <svg viewBox="0 0 40 34"><path d="M8 18l12-11 12 11M8 29l12-11 12 11" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          Swipe up to send
+        </div>
+        <div class="phone-stack"><div class="phone-card back"></div><div class="phone-card" id="phoneCard"></div></div>
+        <div class="phone-dock"><i></i><i></i><i></i></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" id="features">
+    <p class="eyebrow">What it sends</p>
+    <h2>Anything on your phone, in one move.</h2>
+    <div class="cards">
+      <article class="card">
+        <svg viewBox="0 0 28 28"><rect x="3.5" y="5" width="21" height="18" rx="4"/><circle cx="10" cy="11.5" r="2.2" class="fill"/><path d="M4.5 20l6-6 4.5 4.5 3-3 5.5 5.5"/></svg>
+        <h3>Photos and videos</h3>
+        <p>Pick one or fifty from your library. Each one flies across and settles on the grid in full quality.</p>
+      </article>
+      <article class="card">
+        <svg viewBox="0 0 28 28"><path d="M8 3.5h8l6 6V22a2.5 2.5 0 0 1-2.5 2.5h-11A2.5 2.5 0 0 1 6 22V6a2.5 2.5 0 0 1 2-2.5z"/><path d="M15.5 4v6h6"/></svg>
+        <h3>Files of any kind</h3>
+        <p>PDFs, documents, archives, audio. If the Files app can open it, Holo can send it, whatever the size.</p>
+      </article>
+      <article class="card">
+        <svg viewBox="0 0 28 28"><path d="M12 16a5 5 0 0 0 7.1 0l3.4-3.4a5 5 0 0 0-7.1-7.1L14 6.9M16 12a5 5 0 0 0-7.1 0l-3.4 3.4a5 5 0 0 0 7.1 7.1l1.4-1.4" stroke-linecap="round"/></svg>
+        <h3>Links and notes</h3>
+        <p>Paste an address or type a line of text. Double-click the card on your Mac to open the page.</p>
+      </article>
+      <article class="card">
+        <svg viewBox="0 0 28 28"><rect x="4" y="4" width="8.5" height="8.5" rx="2"/><rect x="15.5" y="4" width="8.5" height="8.5" rx="2"/><rect x="4" y="15.5" width="8.5" height="8.5" rx="2"/><rect x="15.5" y="15.5" width="8.5" height="8.5" rx="2"/></svg>
+        <h3>Arrange with your hands</h3>
+        <p>Throw cards around, pinch on the trackpad to stack them, spread them back out, or save the lot as a folder.</p>
+      </article>
+      <article class="card">
+        <svg viewBox="0 0 28 28"><path d="M14 4v13M8.5 11.5L14 17l5.5-5.5M5 21.5h18" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <h3>Drag into any app</h3>
+        <p>Pull a card to the edge of the screen and it becomes a real file. Drop it on the Desktop, in Finder, Mail or a chat.</p>
+      </article>
+      <article class="card">
+        <svg viewBox="0 0 28 28"><rect x="8" y="2.5" width="12" height="23" rx="3.5"/><path d="M12.5 22h3" stroke-linecap="round"/></svg>
+        <h3>Nothing to install on the phone</h3>
+        <p>Scan a code with the Camera and Holo opens in Safari. Add it to your Home Screen to keep it one tap away.</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="band" id="how">
+    <p class="eyebrow">How it works</p>
+    <h2>Set up once. It takes about a minute.</h2>
+    <ol class="steps">
+      <li>
+        <span class="num">01</span>
+        <h3>Open Holo on your Mac</h3>
+        <p>Download it, drag it to Applications and open it. Holo lives in the menu bar and stays out of the way.</p>
+      </li>
+      <li>
+        <span class="num">02</span>
+        <h3>Scan the code</h3>
+        <p>Point your iPhone or iPad camera at the code on your Mac. Both devices need to be on the same Wi-Fi network.</p>
+      </li>
+      <li>
+        <span class="num">03</span>
+        <h3>Swipe up</h3>
+        <p>Choose what to send and flick it towards your Mac. The grid lights up and your files land on it.</p>
+      </li>
+    </ol>
+    <div class="devices">
+      <span>iPhone</span><span>iPad</span><span>iPhone Duo</span><span>MacBook</span><span>iMac</span><span>Mac mini</span><span>Mac Studio</span>
+    </div>
+  </section>
+
+  <section class="band split" id="security">
+    <div>
+      <p class="eyebrow">Security</p>
+      <h2>Your files go from one device to the other. Nowhere else.</h2>
+      <p class="lead small">Holo has no account, no server and no cloud. The transfer happens on your own network, between the two devices in front of you.</p>
+    </div>
+    <ul class="facts">
+      <li><h3>Local only</h3><p>Nothing is uploaded to the internet. Holo works with the router unplugged from the outside world.</p></li>
+      <li><h3>Encrypted with the code you scan</h3><p>The code carries a secret key. Every file is encrypted with ChaCha20 and signed with HMAC-SHA256 before it leaves the phone.</p></li>
+      <li><h3>Only your devices</h3><p>A device that has not scanned the code cannot send anything to your Mac or read what you send.</p></li>
+      <li><h3>A new code whenever you want</h3><p>Create a new code in one click and every device that used the old one is disconnected.</p></li>
+    </ul>
+  </section>
+
+  <section class="band get" id="download">
+    <img src="assets/icon-512.png" width="112" height="112" alt="Holo app icon">
+    <h2>Get Holo for your Mac</h2>
+    <p class="lead small">Free to download and free to use.</p>
+    <div class="cta">
+      <a class="btn btn-main" href="https://github.com/CDAVIO/Holo/releases/latest/download/Holo.dmg">Download for Mac</a>
+      <a class="btn" href="https://github.com/CDAVIO/Holo">View on GitHub</a>
+    </div>
+    <p class="fine">Version 1.0. macOS 13 Ventura or later. Works on Apple silicon and Intel Macs.</p>
+    <div class="note">
+      <h3>Opening Holo for the first time</h3>
+      <p>Holo is not yet notarized by Apple, so macOS asks you to confirm the first launch. Open the app, then go to System Settings, Privacy &amp; Security, and choose Open Anyway. You only do this once.</p>
+      <p>Prefer the Terminal? This installs Holo in Applications and opens it:</p>
+      <pre><code>curl -fsSL https://cdavio.github.io/Holo/install.sh | bash</code></pre>
+    </div>
+  </section>
+
+  <section class="band" id="questions">
+    <p class="eyebrow">Questions</p>
+    <h2>Good to know</h2>
+    <div class="faq">
+      <details><summary>Do I need an app on my iPhone or iPad?</summary><p>No. The phone side runs in Safari. Scan the code on your Mac and it opens. You can add it to the Home Screen so it looks and opens like an app.</p></details>
+      <details><summary>Does it need an internet connection?</summary><p>No. The two devices only need to be on the same Wi-Fi network, or connected through Personal Hotspot.</p></details>
+      <details><summary>Where do my files go?</summary><p>Into the Holo folder inside Downloads, the moment they arrive. You can pick another folder in Settings. Clearing the deck never deletes a file.</p></details>
+      <details><summary>Is there a size limit?</summary><p>No fixed limit. Large videos are sent in pieces, so a dropped connection resumes with the piece that failed. Keep the page open on the phone until the transfer ends.</p></details>
+      <details><summary>How do I open the deck again?</summary><p>Press Control, Option and H, or choose Show Deck from the Holo icon in the menu bar.</p></details>
+      <details><summary>Which devices does it support?</summary><p>Any Mac with macOS 13 or later, and iPhone, iPad or iPhone Duo with a current version of Safari.</p></details>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <nav class="foot-menu" aria-label="Footer">
+    <div class="foot-side">
+      <a href="legal.html#privacy">Privacy</a>
+      <a href="legal.html#license">License</a>
+      <a href="legal.html#security">Security</a>
+    </div>
+    <a class="brand" href="#top"><img src="assets/logo.svg" width="26" height="26" alt=""><span>Holo</span></a>
+    <div class="foot-side foot-right">
+      <a href="https://github.com/CDAVIO/Holo/issues">Support</a>
+      <a href="https://github.com/CDAVIO/Holo/releases">Releases</a>
+      <a href="https://github.com/CDAVIO/Holo">GitHub</a>
+    </div>
+  </nav>
+  <p class="copy">Copyright © 2026 CDAV.IO. Mac, MacBook, iMac, iPhone, iPad and Safari are trademarks of Apple Inc.</p>
+</footer>
+
+<script src="assets/demo.js"></script>
+</body>
+</html>
