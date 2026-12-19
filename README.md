@@ -31,6 +31,8 @@ It is free, it works on your own network, and there is nothing to install on the
 - **Links and notes.** Paste an address or type a line of text. Double-click the card on your Mac to open the page.
 - **Arrange with your hands.** Throw cards around, pinch on the trackpad to stack them, spread them back out, or save the lot as a folder on your Desktop.
 - **Drag into any app.** Pull a card to the edge of the screen and it becomes a real file. Drop it on the Desktop, in Finder, Mail or a chat.
+- **Shake to send.** Turn it on in the phone page's Settings and choose left and right, up and down, or both. It is off until you ask for it.
+- **Your colour.** Lime by default. Pick one of seven colours or mix your own, and the grid, the glow and the phone page change together.
 - **Nothing to install on the phone.** Scan a code with the Camera and Holo opens in Safari. Add it to your Home Screen to keep it one tap away.
 
 ## Install
@@ -56,6 +58,10 @@ curl -fsSL https://cdavio.github.io/Holo/install.sh | bash
 Everything you send is saved in the Holo folder inside Downloads the moment it arrives. You can choose another folder in Settings.
 
 Press Control, Option and H to show or hide the deck at any time.
+
+### Shake to send
+
+Tap the settings button at the top right of the phone page and choose a direction. Safari only shares the motion sensor over a secure link, so Holo opens one from your Mac. The first time, Safari warns that the connection is not private, because the certificate was made by your own Mac and not by a public authority: choose Show Details, then visit this website, and allow motion when Safari asks. After that, a quick shake sends everything in the stack.
 
 | On the deck | What happens |
 | --- | --- |

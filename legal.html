@@ -9,7 +9,7 @@
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="assets/favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
-<link rel="stylesheet" href="assets/site.css">
+<link rel="stylesheet" href="assets/site.css?v=3">
 </head>
 <body>
 <div class="backdrop" aria-hidden="true"></div>
@@ -77,6 +77,7 @@
   </ul>
   <h3>What to keep in mind</h3>
   <p>The page that runs on your phone is loaded from your Mac over your local network without HTTPS, because a Mac on a home network has no public certificate. Your files are still encrypted before they are sent, but for that reason you should only pair on networks you trust, and you should treat the code like a password: anyone who can photograph it can send files to your Mac until you create a new one.</p>
+  <p>Shake to send is optional and off by default. When you turn it on, the phone page is reloaded from your Mac over HTTPS, because Safari only shares the motion sensor with secure pages. The certificate is created on your Mac and signed by nobody else, which is why Safari asks you to confirm it once. Files are encrypted with the key from the code in the same way on both links. Motion readings are used on the phone to recognise a shake and are never sent or stored.</p>
   <h3>Reporting a problem</h3>
   <p>If you find a security problem, please open a report at <a href="https://github.com/CDAVIO/Holo/issues">github.com/CDAVIO/Holo/issues</a>.</p>
 </main>
