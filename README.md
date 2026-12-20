@@ -57,7 +57,7 @@ curl -fsSL https://holo-cdav.netlify.app/install.sh | bash
 3. The first time, your Mac asks whether to allow the device, and shows the same four digits as the phone. Choose Allow.
 4. Choose photos, videos, files or a link on the phone and swipe up.
 
-Everything you send is saved in the Holo folder inside Downloads the moment it arrives. You can choose another folder in Settings.
+Everything you send is saved straight into the Downloads folder on your Mac the moment it arrives, and stays on your Mac. A file whose name is already taken gets a number, so nothing is replaced. You can choose another folder in Settings.
 
 Press Control, Option and H to show or hide the deck at any time.
 
