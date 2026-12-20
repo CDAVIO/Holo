@@ -61,11 +61,11 @@ Everything you send is saved in the Holo folder inside Downloads the moment it a
 
 Press Control, Option and H to show or hide the deck at any time.
 
-To open Holo like an app on the phone, tap Share in Safari, then Add to Home Screen, then Add.
+To open Holo like an app on the phone, tap Share in Safari (on iPhone it can be inside the button with three dots), then View More if it is there, then Add to Home Screen, then Add. Holo shows these steps as soon as your Mac allows the device. The icon opens already connected and ready to send.
 
 ### Shake to send
 
-Tap the settings button at the top right of the phone page and choose a direction. Safari only shares the motion sensor over a secure link, so Holo opens one from your Mac. The first time, Safari warns that the connection is not private, because the certificate was made by your own Mac and not by a public authority: choose Show Details, then visit this website, and allow motion when Safari asks. After that, a quick shake sends everything in the stack.
+Tap the settings button at the top right of the phone page and choose a direction. Safari only shares the motion sensor over a secure link, so Holo opens one from your Mac. The first time, Safari warns that the connection is not private, because the certificate was made by your own Mac and not by a public authority: choose Show Details, then visit this website, and allow motion when Safari asks. After that, one short movement sends everything in the stack: move the hand down and up once, or, in the up and down modes, flick the top of the phone forward or back. Turn shake on before you add Holo to the Home Screen, so the icon keeps it.
 
 | On the deck | What happens |
 | --- | --- |
@@ -83,7 +83,7 @@ Tap the settings button at the top right of the phone page and choose a directio
 - **Local only.** There is no account, no server and no cloud. Files go from one device to the other over your own network.
 - **Encrypted with the code you scan.** The code carries a random 256-bit key. Everything the phone sends is encrypted with ChaCha20 and signed with HMAC-SHA256.
 - **Only your devices.** A new device has to be allowed on your Mac once. Linked Devices lists every device you allowed, with the time it was last active, and lets you rename or remove it.
-- **A new code whenever you want.** Creating a new code disconnects every device that used the old one.
+- **A new code whenever you want.** After a new code, the old one can no longer link anything. Devices you already allowed keep working until you remove them.
 
 The page on the phone is loaded from your Mac over your local network without HTTPS. Your files are encrypted before they are sent, but you should still pair only on networks you trust and treat the code like a password. The full notes are on the [Security page](https://holo-cdav.netlify.app/legal.html#security).
 

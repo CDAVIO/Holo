@@ -75,12 +75,12 @@
     <li>The code you scan contains a random 256-bit key. It is created on your Mac and shared only through the code on your screen.</li>
     <li>Everything the phone sends is encrypted with ChaCha20 and authenticated with HMAC-SHA256 using keys derived from that key. Requests without a valid signature are rejected, and a captured request cannot be replayed.</li>
     <li>A device that scans the code cannot send anything until you allow it on your Mac. Both screens show the same four digits while it waits. Allowed devices are listed under Linked Devices, where you can remove any of them.</li>
-    <li>Creating a new code replaces the key. Devices that used the old code can no longer connect until they scan the new one.</li>
+    <li>Creating a new code replaces the key, and the old code can no longer link anything. A device you already allowed keeps the key it was linked with and keeps working until you remove it under Linked Devices.</li>
     <li>Holo for Mac only accepts connections from the local network and does not open any port on your router.</li>
   </ul>
   <h3>What to keep in mind</h3>
   <p>The page that runs on your phone is loaded from your Mac over your local network without HTTPS, because a Mac on a home network has no public certificate. Your files are still encrypted before they are sent, but for that reason you should only pair on networks you trust, and you should treat the code like a password: anyone who can photograph it can send files to your Mac until you create a new one.</p>
-  <p>Shake to send is optional and off by default. When you turn it on, the phone page is reloaded from your Mac over HTTPS, because Safari only shares the motion sensor with secure pages. The certificate is created on your Mac and signed by nobody else, which is why Safari asks you to confirm it once. Files are encrypted with the key from the code in the same way on both links. Motion readings are used on the phone to recognise a shake and are never sent or stored.</p>
+  <p>Shake to send is optional and off by default. When you turn it on, the phone page is reloaded from your Mac over HTTPS, because Safari only shares the motion sensor with secure pages. The certificate is created on your Mac and signed by nobody else, which is why Safari asks you to confirm it once. Files are encrypted with the key from the code in the same way on both links. Motion readings are used on the phone to recognise a shake or a flick and are never sent or stored.</p>
   <h3>Reporting a problem</h3>
   <p>If you find a security problem, please open a report at <a href="https://github.com/CDAVIO/Holo/issues">github.com/CDAVIO/Holo/issues</a>.</p>
 </main>
