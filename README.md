@@ -91,7 +91,7 @@ The page on the phone is loaded from your Mac over your local network without HT
 
 - A Mac with macOS 13 Ventura or later, Apple silicon or Intel.
 - An iPhone, iPad or iPhone Duo with a current version of Safari.
-- Both on the same network.
+- Both on the same network: the same Wi-Fi, or the Mac joined to the iPhone’s Personal Hotspot when you travel.
 
 ## Questions and feedback
 
