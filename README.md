@@ -29,7 +29,7 @@ It is free, it works on your own network, and there is nothing to install on the
 - **Photos and videos.** Pick one or fifty from your library. Each one flies across and settles on the grid in full quality.
 - **Files of any kind.** PDFs, documents, archives, audio. If the Files app can open it, Holo can send it.
 - **Links and notes.** Paste an address or type a line of text. Double-click the card on your Mac to open the page.
-- **Arrange with your hands.** Throw cards around, pinch on the trackpad to stack them, spread them back out, or save the lot as a folder on your Desktop.
+- **Arrange with your hands.** Throw cards around, pinch on the trackpad to stack them, spread them back out, or gather the lot into one folder in Downloads.
 - **Drag into any app.** Pull a card to the edge of the screen and it becomes a real file. Drop it on the Desktop, in Finder, Mail or a chat.
 - **Shake to send.** Turn it on in the phone page's Settings and choose left and right, up and down, or both. It is off until you ask for it.
 - **Your colour.** Lime by default. Pick one of seven colours or mix your own, and the grid, the glow and the phone page change together.
