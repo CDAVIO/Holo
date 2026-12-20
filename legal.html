@@ -40,7 +40,7 @@
   <ul>
     <li>Files, links and notes you send travel directly from your iPhone or iPad to your Mac over your local network. They are saved in the folder you choose on your Mac.</li>
     <li>The pairing key is stored on your Mac, and in Safari on the device that scanned the code. It never leaves those two devices.</li>
-    <li>Your settings are stored on your Mac.</li>
+    <li>Your settings and the list of linked devices are stored on your Mac. For each device the list holds a random identifier, the name you gave it, and when it was linked and last active.</li>
   </ul>
   <h3>Network access</h3>
   <p>Holo listens for connections on your local network so that your phone can reach your Mac. macOS may ask you to allow this the first time. Holo contacts two things on the internet. GitHub, once a day and whenever you choose Check for Updates, to see whether a newer version exists and to download it when you ask; you can turn the daily check off in Settings. And this website, to see whether the short address used in the code is reachable. Neither request carries anything about you or your files.</p>
@@ -74,7 +74,8 @@
   <ul>
     <li>The code you scan contains a random 256-bit key. It is created on your Mac and shared only through the code on your screen.</li>
     <li>Everything the phone sends is encrypted with ChaCha20 and authenticated with HMAC-SHA256 using keys derived from that key. Requests without a valid signature are rejected, and a captured request cannot be replayed.</li>
-    <li>Creating a new code replaces the key. Devices that used the old code can no longer connect.</li>
+    <li>A device that scans the code cannot send anything until you allow it on your Mac. Both screens show the same four digits while it waits. Allowed devices are listed under Linked Devices, where you can remove any of them.</li>
+    <li>Creating a new code replaces the key. Devices that used the old code can no longer connect until they scan the new one.</li>
     <li>Holo for Mac only accepts connections from the local network and does not open any port on your router.</li>
   </ul>
   <h3>What to keep in mind</h3>

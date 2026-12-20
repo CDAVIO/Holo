@@ -15,7 +15,7 @@
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="assets/favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
-<link rel="stylesheet" href="assets/site.css?v=4">
+<link rel="stylesheet" href="assets/site.css?v=5">
 </head>
 <body>
 <div class="backdrop" aria-hidden="true"></div>
@@ -151,7 +151,7 @@
     <ul class="facts">
       <li><h3>Local only</h3><p>Nothing is uploaded to the internet. Holo works with the router unplugged from the outside world.</p></li>
       <li><h3>Encrypted with the code you scan</h3><p>The code carries a secret key. Every file is encrypted with ChaCha20 and signed with HMAC-SHA256 before it leaves the phone.</p></li>
-      <li><h3>Only your devices</h3><p>A device that has not scanned the code cannot send anything to your Mac or read what you send.</p></li>
+      <li><h3>Only your devices</h3><p>A new device has to be allowed on your Mac once. Linked Devices shows every device you allowed, and removes one with a click.</p></li>
       <li><h3>A new code whenever you want</h3><p>Create a new code in one click and every device that used the old one is disconnected.</p></li>
     </ul>
   </section>
@@ -177,7 +177,10 @@
     <p class="eyebrow"><svg viewBox="0 0 18 18" aria-hidden="true"><path d="M3.5 2.5h11a1.5 1.5 0 0 1 1.5 1.5v7a1.5 1.5 0 0 1-1.5 1.5H9l-3.5 3v-3h-2A1.5 1.5 0 0 1 2 11V4a1.5 1.5 0 0 1 1.5-1.5z"/></svg>Questions</p>
     <h2>Good to know</h2>
     <div class="faq">
-      <details><summary>Do I need an app on my iPhone or iPad?</summary><p>No. The phone side runs in Safari. Scan the code on your Mac and it opens. You can add it to the Home Screen so it looks and opens like an app.</p></details>
+      <details><summary>Do I need an app on my iPhone or iPad?</summary><p>No. The phone side runs in Safari. Scan the code on your Mac, tap the link and allow the device on your Mac. After that it is one of your linked devices.</p></details>
+      <details><summary>How do I add Holo to my Home Screen?</summary><p>Open Holo in Safari on your iPhone or iPad. Tap Share, the square with an arrow pointing up; on newer versions it is inside the button with three dots. Scroll down, tap Add to Home Screen, then tap Add. Holo now opens from its own icon, like an app and without the address bar.</p></details>
+      <details><summary>Who can send to my Mac?</summary><p>Only the devices you allow. When a new device scans the code, your Mac asks once and shows the same four digits as the phone. Linked Devices, in the Holo menu, lists every device with the time it was last active, and lets you rename or remove it.</p></details>
+      <details><summary>Does it work from another network or over the internet?</summary><p>No. Your phone and your Mac have to be on the same network: the same Wi-Fi, or the Mac joined to the phone’s Personal Hotspot. Files never travel over the internet, which is also why nothing is uploaded anywhere.</p></details>
       <details><summary>Does it need an internet connection?</summary><p>No. The two devices only need to be on the same Wi-Fi network, or connected through Personal Hotspot.</p></details>
       <details><summary>Where do my files go?</summary><p>Into the Holo folder inside Downloads, the moment they arrive. You can pick another folder in Settings. Clearing the deck never deletes a file.</p></details>
       <details><summary>Is there a size limit?</summary><p>No fixed limit. Large videos are sent in pieces, so a dropped connection resumes with the piece that failed. Keep the page open on the phone until the transfer ends.</p></details>
@@ -212,6 +215,6 @@
   <p class="copy">Copyright © 2026 CDAV.IO. Mac, MacBook, iMac, iPhone, iPad and Safari are trademarks of Apple Inc.</p>
 </footer>
 
-<script src="assets/demo.js?v=4"></script>
+<script src="assets/demo.js?v=5"></script>
 </body>
 </html>

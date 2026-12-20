@@ -52,13 +52,16 @@ curl -fsSL https://holo-cdav.netlify.app/install.sh | bash
 
 ## Use
 
-1. Click the Holo icon in the menu bar and choose Connect iPhone or iPad.
-2. Point your iPhone or iPad camera at the code. Both devices need to be on the same Wi-Fi network, or connected through Personal Hotspot.
-3. Choose photos, videos, files or a link on the phone and swipe up.
+1. Click the Holo icon in the menu bar and choose Linked Devices.
+2. Point your iPhone or iPad camera at the code and tap the link. Both devices need to be on the same Wi-Fi network, or connected through Personal Hotspot.
+3. The first time, your Mac asks whether to allow the device, and shows the same four digits as the phone. Choose Allow.
+4. Choose photos, videos, files or a link on the phone and swipe up.
 
 Everything you send is saved in the Holo folder inside Downloads the moment it arrives. You can choose another folder in Settings.
 
 Press Control, Option and H to show or hide the deck at any time.
+
+To open Holo like an app on the phone, tap Share in Safari, then Add to Home Screen, then Add.
 
 ### Shake to send
 
@@ -79,7 +82,7 @@ Tap the settings button at the top right of the phone page and choose a directio
 
 - **Local only.** There is no account, no server and no cloud. Files go from one device to the other over your own network.
 - **Encrypted with the code you scan.** The code carries a random 256-bit key. Everything the phone sends is encrypted with ChaCha20 and signed with HMAC-SHA256.
-- **Only your devices.** A device that has not scanned the code cannot send anything to your Mac or read what you send.
+- **Only your devices.** A new device has to be allowed on your Mac once. Linked Devices lists every device you allowed, with the time it was last active, and lets you rename or remove it.
 - **A new code whenever you want.** Creating a new code disconnects every device that used the old one.
 
 The page on the phone is loaded from your Mac over your local network without HTTPS. Your files are encrypted before they are sent, but you should still pair only on networks you trust and treat the code like a password. The full notes are on the [Security page](https://holo-cdav.netlify.app/legal.html#security).
