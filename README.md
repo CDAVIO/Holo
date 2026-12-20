@@ -81,11 +81,11 @@ Tap the settings button at the top right of the phone page and choose a directio
 ## Security
 
 - **Local only.** There is no account, no server and no cloud. Files go from one device to the other over your own network.
-- **Encrypted with the code you scan.** The code carries a random 256-bit key. Everything the phone sends is encrypted with ChaCha20 and signed with HMAC-SHA256.
-- **Only your devices.** A new device has to be allowed on your Mac once. Linked Devices lists every device you allowed, with the time it was last active, and lets you rename or remove it.
-- **A new code whenever you want.** After a new code, the old one can no longer link anything. Devices you already allowed keep working until you remove them.
+- **A key for every device.** The code only lets a device ask. Once you allow it, the device and your Mac agree on a key of their own (X25519), and everything the phone sends is encrypted with ChaCha20 and signed with HMAC-SHA256.
+- **Only your devices.** A new device has to be allowed on your Mac once, with the same four digits on both screens. Linked Devices lists every device you allowed, with the time it was last active, and lets you rename or remove it. Removing a device ends its access at once.
+- **A new code whenever you want.** After a new code, the old one is worth nothing. Devices you already allowed have keys of their own and keep working until you remove them.
 
-The page on the phone is loaded from your Mac over your local network without HTTPS. Your files are encrypted before they are sent, but you should still pair only on networks you trust and treat the code like a password. The full notes are on the [Security page](https://holo-cdav.netlify.app/legal.html#security).
+The page on the phone is loaded from your Mac over your local network without HTTPS. Your files are encrypted before they are sent, but you should still pair only on networks you trust, and check that both screens show the same four digits before you choose Allow. The full notes are on the [Security page](https://holo-cdav.netlify.app/legal.html#security).
 
 ## Requirements
 
