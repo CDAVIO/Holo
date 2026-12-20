@@ -370,13 +370,17 @@
     update(clock, dt);
     if (cycleStart !== before) swiped = 0;
     draw(clock);
-    requestAnimationFrame(frame);
+    pendingFrame = requestAnimationFrame(frame);
   }
 
+  // One frame is ever waiting: a tab that was hidden keeps its last request, and coming back
+  // must not add a second loop beside it.
+  var pendingFrame = 0;
   function setRunning(on) {
     if (on === running) return;
     running = on;
-    if (on) { last = performance.now(); requestAnimationFrame(frame); }
+    cancelAnimationFrame(pendingFrame);
+    if (on) { last = performance.now(); pendingFrame = requestAnimationFrame(frame); }
   }
 
   reset(0);
